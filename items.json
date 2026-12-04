@@ -1,4 +1,34 @@
 {
- "updated": "2026-12-04T19:51:44+09:00",
- "cards": []
+ "updated": "2026-12-04T21:03:35+09:00",
+ "cards": [
+  {
+   "code": "jw01",
+   "date": "2026-12-04",
+   "theme": "12월 연말 모임 룩",
+   "sub": "퇴근하고 바로 갈 3벌",
+   "looks": [
+    {
+     "no": 1,
+     "name": "울블렌디드 하프코트",
+     "store": "미쏘",
+     "link": "https://s.zigzag.kr/abr/uFEzxlZGQJ",
+     "photo": "covers/jw01_1.webp"
+    },
+    {
+     "no": 2,
+     "name": "헤일런 울 딥 브이 니트",
+     "store": "트렌디어패럴",
+     "link": "https://s.zigzag.kr/abr/j4M9RkU366",
+     "photo": "covers/jw01_2.webp"
+    },
+    {
+     "no": 3,
+     "name": "르에나 진주 트위드 원피스",
+     "store": "아뜨랑스",
+     "link": "https://s.zigzag.kr/abr/AXp79SMn5U",
+     "photo": "covers/jw01_3.webp"
+    }
+   ]
+  }
+ ]
 }
