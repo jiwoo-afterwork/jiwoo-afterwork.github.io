@@ -1,0 +1,90 @@
+/* 지우 링크 페이지 — 값·이유는 docs/DESIGN.md 가 정본. 컴포넌트는 역할 토큰 이름만 쓴다. */
+@font-face { font-family: "JiwooDisplay"; src: url("jiwoo-display.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "JiwooBody"; src: url("jiwoo-body.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+
+:root {
+  color-scheme: light;
+  --canvas: #FCF4EE; --surface: #FFFDFB; --surface-2: #F5EBE2;
+  --line: #E1D5CA; --line-strong: #C3B4A7;
+  --ink-1: #1F1A15; --ink-2: #534C45; --ink-3: #706760;
+  --accent: #7C2135; --accent-hover: #6B1429; --on-accent: #FFFFFF;
+  --focus-ring: var(--accent);
+  --font-display: "JiwooDisplay", "JiwooBody", system-ui, sans-serif;
+  --font-body: "JiwooBody", system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  --gutter: 20px; --section: 32px; --measure: 480px;
+  --r-sm: 8px; --r-md: 16px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--canvas); }
+body {
+  margin: 0; min-height: 100dvh; background: var(--canvas); color: var(--ink-1);
+  font: 400 16px/1.6 var(--font-body); font-synthesis: none; word-break: keep-all; overflow-wrap: anywhere;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+h1, h2, h3, p, ol, ul { margin: 0; padding: 0; font-weight: 400; }
+ol, ul { list-style: none; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; border-radius: var(--r-sm); }
+
+.wrap { width: 100%; max-width: var(--measure); margin: 0 auto; padding-left: max(var(--gutter), env(safe-area-inset-left)); padding-right: max(var(--gutter), env(safe-area-inset-right)); }
+
+/* 1. 고지 바 — 첫 화면, 주 버튼보다 앞 */
+.notice { background: var(--surface-2); border-bottom: 1px solid var(--line); color: var(--ink-2); font-size: 12px; line-height: 1.5; padding: 12px 0; }
+.notice p { text-wrap: balance; }
+.notice b { font-weight: 400; color: var(--ink-1); }
+
+/* 2. 소개 */
+.who { padding-top: var(--section); }
+.who-row { display: flex; align-items: center; gap: 16px; }
+.avatar { width: 80px; height: 80px; border-radius: 999px; border: 1px solid var(--line-strong); flex: none; background: var(--surface-2); }
+.who h1 { font: 400 40px/1.1 var(--font-display); letter-spacing: -0.01em; }
+.who-tag { color: var(--ink-2); font-size: 14px; line-height: 1.4; margin-top: 4px; }
+.bio { margin-top: 16px; color: var(--ink-1); font-size: 15px; line-height: 1.6; }
+.bio p + p { margin-top: 2px; }
+
+/* 3. 릴스별 룩 카드 */
+.reels { margin-top: var(--section); }
+.reel { padding: var(--section) 0 0; border-top: 1px solid var(--line); }
+.reel:first-child { border-top: 0; padding-top: 0; }
+.reel + .reel { margin-top: var(--section); }
+.reel-date { font-size: 12px; color: var(--ink-3); line-height: 1.4; }
+.reel h2 { font: 400 28px/1.25 var(--font-display); margin-top: 4px; text-wrap: balance; }
+.reel-sub { color: var(--ink-2); font-size: 15px; margin-top: 2px; }
+.looks { margin-top: 16px; display: grid; gap: 12px; }
+.look { display: flex; gap: 16px; padding: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); }
+.look-img { width: 132px; height: 176px; flex: none; object-fit: cover; border-radius: var(--r-sm); background: var(--surface-2); border: 1px solid var(--line); }
+.look-body { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.look-no { font: 400 24px/1.2 var(--font-display); }
+.look-name { font-size: 16px; line-height: 1.4; margin-top: 4px; }
+.look-store { color: var(--ink-2); font-size: 14px; line-height: 1.4; margin-top: 2px; }
+
+/* 주 버튼 — 하나의 스타일 */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 0 20px; margin-top: auto;
+  background: var(--accent); color: var(--on-accent); border-radius: 999px; text-decoration: none; font-size: 15px; line-height: 1.2; white-space: nowrap;
+  -webkit-tap-highlight-color: transparent; transition: transform 0.12s var(--ease); }
+.btn:active { transform: scale(0.98); }
+.btn .i { width: 16px; height: 16px; flex: none; }
+@media (hover: hover) and (pointer: fine) { .btn:hover { background: var(--accent-hover); } }
+
+.empty { margin-top: var(--section); padding: var(--section) 0; border-top: 1px solid var(--line); color: var(--ink-2); }
+.empty h2 { font: 400 28px/1.25 var(--font-display); color: var(--ink-1); }
+.empty p { margin-top: 8px; }
+
+/* 4. 맺음 */
+.foot { margin-top: var(--section); padding-top: 24px; padding-bottom: 48px; border-top: 1px solid var(--line); color: var(--ink-2); font-size: 14px; }
+.foot p + p { margin-top: 12px; }
+.back { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
+
+/* 모션 허용 목록(DESIGN.md Motion): ① 첫 화면 등장 ② 버튼 눌림. 그 밖 없음 */
+@keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: no-preference) {
+  .rise { animation: rise 0.4s var(--ease) both; }
+  .rise.d1 { animation-delay: 80ms; }
+  .rise.d2 { animation-delay: 160ms; }
+  .rise.d3 { animation-delay: 240ms; }
+}
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+@media (max-width: 360px) { .look-img { width: 112px; height: 150px; } .look { gap: 12px; } }
