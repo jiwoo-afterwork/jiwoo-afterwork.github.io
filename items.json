@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-04T21:03:35+09:00",
+ "updated": "2026-12-05T21:00:12+09:00",
  "cards": [
+  {
+   "code": "jw02",
+   "date": "2026-12-05",
+   "theme": "12월 출근룩",
+   "sub": "칼바람 뚫고 광화문 가는 5년차 대리",
+   "looks": [
+    {
+     "no": 1,
+     "name": "UTMOST 세일러 울 핸드메이드 코트",
+     "store": "리얼코코",
+     "link": "https://s.zigzag.kr/abr/0i0kaCPUaF",
+     "photo": "covers/jw02_1.webp"
+    },
+    {
+     "no": 2,
+     "name": "스팅 트위스트 꽈배기 니트",
+     "store": "니어웨어",
+     "link": "https://s.zigzag.kr/abr/b19lmsLmbU",
+     "photo": "covers/jw02_2.webp"
+    },
+    {
+     "no": 3,
+     "name": "소피 브이넥 니트",
+     "store": "어텀",
+     "link": "https://s.zigzag.kr/abr/BSjSpZWUU4",
+     "photo": "covers/jw02_3.webp"
+    }
+   ]
+  },
   {
    "code": "jw01",
    "date": "2026-12-04",
