@@ -1,35 +1,6 @@
 {
- "updated": "2026-12-06T21:06:57+09:00",
+ "updated": "2026-12-06T21:47:13+09:00",
  "cards": [
-  {
-   "code": "jw04",
-   "date": "2026-12-06",
-   "theme": "퇴근 후 데이트룩",
-   "sub": "회사에서 입던 그대로 가는 5년차 대리",
-   "looks": [
-    {
-     "no": 1,
-     "name": "알파카 히든 핸드메이드 롱 코트",
-     "store": "디어먼트",
-     "link": "https://s.zigzag.kr/abr/oPoC2uJQt4",
-     "photo": "covers/jw04_1.webp"
-    },
-    {
-     "no": 2,
-     "name": "세일러 카라 슬림핏 니트",
-     "store": "하네",
-     "link": "https://s.zigzag.kr/abr/Bz7MxWOiWG",
-     "photo": "covers/jw04_2.webp"
-    },
-    {
-     "no": 3,
-     "name": "플리츠 카라 니트 원피스 벨트SET",
-     "store": "뮤즈모브",
-     "link": "https://s.zigzag.kr/abr/WkmJ3yKwVI",
-     "photo": "covers/jw04_3.webp"
-    }
-   ]
-  },
   {
    "code": "jw01",
    "date": "2026-12-04",
