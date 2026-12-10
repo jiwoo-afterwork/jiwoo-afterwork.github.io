@@ -1,6 +1,184 @@
 {
- "updated": "2026-12-06T21:47:13+09:00",
+ "updated": "2026-12-10T16:39:44+09:00",
  "cards": [
+  {
+   "code": "jw04",
+   "date": "2026-12-09",
+   "theme": "퇴근 후 데이트룩",
+   "sub": "회사에서 입던 그대로 가는 5년차 대리",
+   "looks": [
+    {
+     "no": 1,
+     "name": "알파카 히든 핸드메이드 롱 코트",
+     "store": "디어먼트",
+     "link": "https://s.zigzag.kr/abr/oPoC2uJQt4",
+     "photo": "covers/jw04_1.webp"
+    },
+    {
+     "no": 2,
+     "name": "세일러 카라 슬림핏 니트",
+     "store": "하네",
+     "link": "https://s.zigzag.kr/abr/Bz7MxWOiWG",
+     "photo": "covers/jw04_2.webp"
+    },
+    {
+     "no": 3,
+     "name": "플리츠 카라 니트 원피스 벨트SET",
+     "store": "뮤즈모브",
+     "link": "https://s.zigzag.kr/abr/WkmJ3yKwVI",
+     "photo": "covers/jw04_3.webp"
+    },
+    {
+     "no": 4,
+     "name": "시어링 스웨이드 무스탕",
+     "store": "에이비글",
+     "link": "https://s.zigzag.kr/abr/chyVPKx4Sg",
+     "photo": "covers/jw04_4.webp"
+    },
+    {
+     "no": 5,
+     "name": "폭스퍼 울 케이프 코트",
+     "store": "커브미",
+     "link": "https://s.zigzag.kr/abr/fnosnsbPwA",
+     "photo": "covers/jw04_5.webp"
+    },
+    {
+     "no": 6,
+     "name": "레이어드 슬릿 롱스커트",
+     "store": "커먼유니크",
+     "link": "https://s.zigzag.kr/abr/lsIUtFoxzk",
+     "photo": "covers/jw04_6.webp"
+    },
+    {
+     "no": 7,
+     "name": "노르딕 눈송이 집업 니트",
+     "store": "페트리코어",
+     "link": "https://s.zigzag.kr/abr/uilNiDp1RG",
+     "photo": "covers/jw04_7.webp"
+    },
+    {
+     "no": 8,
+     "name": "슬림핏 자켓 롱스커트 세트",
+     "store": "르뚜앙",
+     "link": "https://s.zigzag.kr/abr/spPDOHUWFB",
+     "photo": "covers/jw04_8.webp"
+    },
+    {
+     "no": 9,
+     "name": "골반 부츠컷 데님팬츠",
+     "store": "프롬데이원",
+     "link": "https://s.zigzag.kr/abr/Mp8l26wCVH",
+     "photo": "covers/jw04_9.webp"
+    }
+   ]
+  },
+  {
+   "code": "jw02",
+   "date": "2026-12-08",
+   "theme": "12월 출근룩",
+   "sub": "칼바람 뚫고 광화문 가는 5년차 대리",
+   "looks": [
+    {
+     "no": 1,
+     "name": "UTMOST 세일러 울 핸드메이드 코트",
+     "store": "리얼코코",
+     "link": "https://s.zigzag.kr/abr/0i0kaCPUaF",
+     "photo": "covers/jw02_1.webp"
+    },
+    {
+     "no": 2,
+     "name": "스팅 트위스트 꽈배기 니트",
+     "store": "니어웨어",
+     "link": "https://s.zigzag.kr/abr/b19lmsLmbU",
+     "photo": "covers/jw02_2.webp"
+    },
+    {
+     "no": 3,
+     "name": "소피 브이넥 니트",
+     "store": "어텀",
+     "link": "https://s.zigzag.kr/abr/BSjSpZWUU4",
+     "photo": "covers/jw02_3.webp"
+    },
+    {
+     "no": 4,
+     "name": "울 핸드메이드 롱코트",
+     "store": "미쏘",
+     "link": "https://s.zigzag.kr/abr/3fjWlyRON2",
+     "photo": "covers/jw02_4.webp"
+    },
+    {
+     "no": 5,
+     "name": "발마칸 헤링본 롱코트",
+     "store": "디어먼트",
+     "link": "https://s.zigzag.kr/abr/hWQiiaNQ4d",
+     "photo": "covers/jw02_5.webp"
+    },
+    {
+     "no": 6,
+     "name": "부츠컷 융 슬랙스",
+     "store": "원로그",
+     "link": "https://s.zigzag.kr/abr/HzWPfLWTFS",
+     "photo": "covers/jw02_6.webp"
+    },
+    {
+     "no": 7,
+     "name": "하프넥 샤틴 타이 블라우스",
+     "store": "에브리모닝",
+     "link": "https://s.zigzag.kr/abr/cF4tSlyimS",
+     "photo": "covers/jw02_7.webp"
+    },
+    {
+     "no": 8,
+     "name": "딥브이넥 니트",
+     "store": "슬로우앤드",
+     "link": "https://s.zigzag.kr/abr/6DuICAfj99",
+     "photo": "covers/jw02_8.webp"
+    },
+    {
+     "no": 9,
+     "name": "레이어드 새틴 롱스커트",
+     "store": "아뜨랑스",
+     "link": "https://s.zigzag.kr/abr/GityWqbpph",
+     "photo": "covers/jw02_9.webp"
+    },
+    {
+     "no": 10,
+     "name": "오버핏 코듀로이 셔츠",
+     "store": "매니크",
+     "link": "https://s.zigzag.kr/abr/tqWwWplxQe",
+     "photo": "covers/jw02_10.webp"
+    }
+   ]
+  },
+  {
+   "code": "jw03",
+   "date": "2026-12-07",
+   "theme": "송년회·홈파티 모임룩",
+   "sub": "회식 끝나고 친구 집 가는 5년차 대리",
+   "looks": [
+    {
+     "no": 1,
+     "name": "플러피 헤어리 울 오픈 카라 크롭 니트",
+     "store": "디어먼트",
+     "link": "https://s.zigzag.kr/abr/CRy9TOyEiR",
+     "photo": "covers/jw03_1.webp"
+    },
+    {
+     "no": 2,
+     "name": "레제 루즈핏 앙고라 퍼 가디건",
+     "store": "프렌치오브",
+     "link": "https://s.zigzag.kr/abr/FBIjGwvFEe",
+     "photo": "covers/jw03_2.webp"
+    },
+    {
+     "no": 3,
+     "name": "오너먼트 실버 케이블 니트",
+     "store": "유리에",
+     "link": "https://s.zigzag.kr/abr/ReREoUDMnn",
+     "photo": "covers/jw03_3.webp"
+    }
+   ]
+  },
   {
    "code": "jw01",
    "date": "2026-12-04",
