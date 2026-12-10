@@ -1,6 +1,84 @@
 {
- "updated": "2026-12-10T16:39:44+09:00",
+ "updated": "2026-12-10T21:02:35+09:00",
  "cards": [
+  {
+   "code": "jw05",
+   "date": "2026-12-10",
+   "theme": "겨울 니트 모음",
+   "sub": "출근부터 주말까지 지우 니트 모음",
+   "looks": [
+    {
+     "no": 1,
+     "name": "캔들 노르딕 라운드 니트",
+     "store": "그레이스뮤즈",
+     "link": "https://s.zigzag.kr/abr/lWm1J912lf",
+     "photo": "covers/jw05_1.webp"
+    },
+    {
+     "no": 2,
+     "name": "브이넥 레이어드 가디건 세트",
+     "store": "바이영",
+     "link": "https://s.zigzag.kr/abr/u1Pkl4S7jz",
+     "photo": "covers/jw05_2.webp"
+    },
+    {
+     "no": 3,
+     "name": "조이 케이블 알파카 가디건",
+     "store": "어베인",
+     "link": "https://s.zigzag.kr/abr/HeiXeKMayv",
+     "photo": "covers/jw05_3.webp"
+    },
+    {
+     "no": 4,
+     "name": "폴링 스트라이프 아노락 니트",
+     "store": "그레이스뮤즈",
+     "link": "https://s.zigzag.kr/abr/XCInNAwctI",
+     "photo": "covers/jw05_4.webp"
+    },
+    {
+     "no": 5,
+     "name": "이큐브 부클 반집업 니트",
+     "store": "바온",
+     "link": "https://s.zigzag.kr/abr/2mxaEyYtRV",
+     "photo": "covers/jw05_5.webp"
+    },
+    {
+     "no": 6,
+     "name": "세이 셔츠 레이어링 니트",
+     "store": "슬로우앤드",
+     "link": "https://s.zigzag.kr/abr/Xg4W8LwHyR",
+     "photo": "covers/jw05_6.webp"
+    },
+    {
+     "no": 7,
+     "name": "페이션트 아가일 가디건",
+     "store": "하네",
+     "link": "https://s.zigzag.kr/abr/SbZWyoq4rq",
+     "photo": "covers/jw05_7.webp"
+    },
+    {
+     "no": 8,
+     "name": "루돌프 카라 니트 베스트",
+     "store": "민지콩",
+     "link": "https://s.zigzag.kr/abr/uuP5GNs6Mz",
+     "photo": "covers/jw05_8.webp"
+    },
+    {
+     "no": 9,
+     "name": "퍼 니트 집업",
+     "store": "블랙업",
+     "link": "https://s.zigzag.kr/abr/qJI39NG1Ll",
+     "photo": "covers/jw05_9.webp"
+    },
+    {
+     "no": 10,
+     "name": "스퀘어넥 플레어 가디건",
+     "store": "미케네",
+     "link": "https://s.zigzag.kr/abr/f5HlquuZfe",
+     "photo": "covers/jw05_10.webp"
+    }
+   ]
+  },
   {
    "code": "jw04",
    "date": "2026-12-09",
