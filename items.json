@@ -1,6 +1,84 @@
 {
- "updated": "2026-12-14T21:02:02+09:00",
+ "updated": "2026-12-18T21:00:49+09:00",
  "cards": [
+  {
+   "code": "jw07",
+   "date": "2026-12-18",
+   "theme": "크리스마스 레드 데이트룩",
+   "sub": "광화문 5년차 대리 크리스마스 퇴근룩",
+   "looks": [
+    {
+     "no": 1,
+     "name": "크롭 스웨이드 무스탕",
+     "store": "콜릿",
+     "link": "https://s.zigzag.kr/abr/beNC4IuXtF",
+     "photo": "covers/jw07_1.webp"
+    },
+    {
+     "no": 2,
+     "name": "울 코트자켓",
+     "store": "가내스라",
+     "link": "https://s.zigzag.kr/abr/MK8m5rR6or",
+     "photo": "covers/jw07_2.webp"
+    },
+    {
+     "no": 3,
+     "name": "모직 뷔스티에 원피스",
+     "store": "밀크티",
+     "link": "https://s.zigzag.kr/abr/iiKqfRkKzo",
+     "photo": "covers/jw07_3.webp"
+    },
+    {
+     "no": 4,
+     "name": "체크 미디스커트",
+     "store": "니썸",
+     "link": "https://s.zigzag.kr/abr/mXFI6F4hfw",
+     "photo": "covers/jw07_4.webp"
+    },
+    {
+     "no": 5,
+     "name": "골지 헨리넥 니트",
+     "store": "모렌트",
+     "link": "https://s.zigzag.kr/abr/uAKcL0MYHq",
+     "photo": "covers/jw07_5.webp"
+    },
+    {
+     "no": 6,
+     "name": "넥 포인트 랩 블라우스",
+     "store": "미케네",
+     "link": "https://s.zigzag.kr/abr/Bg7lJCo6zu",
+     "photo": "covers/jw07_6.webp"
+    },
+    {
+     "no": 7,
+     "name": "매니쉬 롱코트",
+     "store": "슬로우앤드",
+     "link": "https://s.zigzag.kr/abr/1iukdlMfJp",
+     "photo": "covers/jw07_7.webp"
+    },
+    {
+     "no": 8,
+     "name": "하이넥 맥코트",
+     "store": "다상",
+     "link": "https://s.zigzag.kr/abr/TuE7n2UHhI",
+     "photo": "covers/jw07_8.webp"
+    },
+    {
+     "no": 9,
+     "name": "트위드 투피스 세트",
+     "store": "리리앤코",
+     "link": "https://s.zigzag.kr/abr/kryKeFJPar",
+     "photo": "covers/jw07_9.webp"
+    },
+    {
+     "no": 10,
+     "name": "홀터넥 슬림니트",
+     "store": "슬로우앤드",
+     "link": "https://s.zigzag.kr/abr/zedNIoIlnW",
+     "photo": "covers/jw07_10.webp"
+    }
+   ]
+  },
   {
    "code": "jw06",
    "date": "2026-12-14",
