@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-18T21:00:49+09:00",
+ "updated": "2026-12-21T21:09:27+09:00",
  "cards": [
+  {
+   "code": "jw08",
+   "date": "2026-12-21",
+   "theme": "12월 동료 결혼식룩",
+   "sub": "회사 선배 호텔 결혼식 가는 날",
+   "looks": [
+    {
+     "no": 1,
+     "name": "브러쉬 울 하프 코트",
+     "store": "디어먼트",
+     "link": "https://s.zigzag.kr/abr/Mz5vlY1q7o",
+     "photo": "covers/jw08_1.webp"
+    },
+    {
+     "no": 2,
+     "name": "벨트 플리츠 롱 원피스",
+     "store": "리리앤코",
+     "link": "https://s.zigzag.kr/abr/nHhcHZiFdM",
+     "photo": "covers/jw08_2.webp"
+    },
+    {
+     "no": 3,
+     "name": "라운드넥 트위드 자켓",
+     "store": "미쏘",
+     "link": "https://s.zigzag.kr/abr/jLGuFskBLa",
+     "photo": "covers/jw08_3.webp"
+    }
+   ]
+  },
   {
    "code": "jw07",
    "date": "2026-12-18",
