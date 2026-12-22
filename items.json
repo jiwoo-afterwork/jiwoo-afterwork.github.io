@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-21T21:09:27+09:00",
+ "updated": "2026-12-22T21:07:26+09:00",
  "cards": [
+  {
+   "code": "jw09",
+   "date": "2026-12-22",
+   "theme": "이브 와인바 데이트룩",
+   "sub": "이브에 와인바 가는 대리 데이트",
+   "looks": [
+    {
+     "no": 1,
+     "name": "퍼후드 덕다운 패딩",
+     "store": "아뜨랑스",
+     "link": "https://s.zigzag.kr/abr/7sdnh5hTlW",
+     "photo": "covers/jw09_1.webp"
+    },
+    {
+     "no": 2,
+     "name": "벨티드 울 맥코트",
+     "store": "로엠",
+     "link": "https://s.zigzag.kr/abr/TzAgoWya6o",
+     "photo": "covers/jw09_2.webp"
+    },
+    {
+     "no": 3,
+     "name": "레이스 베스트 투피스",
+     "store": "프롬비기닝",
+     "link": "https://s.zigzag.kr/abr/at43SsIdxd",
+     "photo": "covers/jw09_3.webp"
+    }
+   ]
+  },
   {
    "code": "jw08",
    "date": "2026-12-21",
