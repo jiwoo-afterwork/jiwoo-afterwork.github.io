@@ -10,3 +10,14 @@ if (location.hostname === "jiwoo-afterwork.github.io") {
   window.goatcounter.no_onload = true; window.goatcounter.no_events = true;
   location.replace("https://jiwoo-afterwork.pages.dev/" + location.search + location.hash);
 }
+
+function openLinkedReel() {
+  const id = location.hash.slice(1);
+  if (!/^jw[0-9]+$/.test(id)) return;
+  const reel = document.getElementById(id);
+  if (!(reel instanceof HTMLDetailsElement)) return;
+  reel.open = true;
+  reel.scrollIntoView();
+}
+document.addEventListener("DOMContentLoaded", openLinkedReel);
+window.addEventListener("hashchange", openLinkedReel);

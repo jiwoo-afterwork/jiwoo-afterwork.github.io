@@ -1,90 +1,277 @@
-/* 지우 링크 페이지 — 값·이유는 docs/DESIGN.md 가 정본. 컴포넌트는 역할 토큰 이름만 쓴다. */
-@font-face { font-family: "JiwooDisplay"; src: url("jiwoo-display.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "JiwooBody"; src: url("jiwoo-body.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+/* 지우의 퇴근 후 사진첩 · docs/DESIGN.md */
+@font-face {
+  font-family: "JiwooDisplay";
+  src: url("jiwoo-display.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
 
 :root {
   color-scheme: light;
-  --canvas: #FCF4EE; --surface: #FFFDFB; --surface-2: #F5EBE2;
-  --line: #E1D5CA; --line-strong: #C3B4A7;
-  --ink-1: #1F1A15; --ink-2: #534C45; --ink-3: #706760;
-  --accent: #7C2135; --accent-hover: #6B1429; --on-accent: #FFFFFF;
-  --focus-ring: var(--accent);
-  --font-display: "JiwooDisplay", "JiwooBody", system-ui, sans-serif;
-  --font-body: "JiwooBody", system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
-  --gutter: 20px; --section: 32px; --measure: 480px;
-  --r-sm: 8px; --r-md: 16px;
-  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --paper: #FCF4EE;
+  --mat: #F2E8DE;
+  --rule: #DCCDC1;
+  --ink: #231D19;
+  --muted: #65594F;
+  --wine: #7C2135;
+  --hand: "JiwooDisplay", system-ui, sans-serif;
+  --gutter: 16px;
+  --measure: 480px;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; background: var(--canvas); }
+html { background: var(--paper); -webkit-text-size-adjust: 100%; }
 body {
-  margin: 0; min-height: 100dvh; background: var(--canvas); color: var(--ink-1);
-  font: 400 16px/1.6 var(--font-body); font-synthesis: none; word-break: keep-all; overflow-wrap: anywhere;
+  margin: 0;
   padding-bottom: env(safe-area-inset-bottom);
+  font: 400 1rem/1.5 system-ui, -apple-system, "Apple SD Gothic Neo", sans-serif;
+  color: var(--ink);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  letter-spacing: -.02em;
 }
-h1, h2, h3, p, ol, ul { margin: 0; padding: 0; font-weight: 400; }
-ol, ul { list-style: none; }
-img { display: block; max-width: 100%; }
-a { color: inherit; }
-:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; border-radius: var(--r-sm); }
+h1, h2, p, ol { margin: 0; padding: 0; }
+h1, h2, .tab, .number {
+  font: 400 2rem/1.1 var(--hand);
+  letter-spacing: normal;
+  font-synthesis: none;
+}
+h2 { text-wrap: balance; }
+ol { list-style: none; }
+img { display: block; width: 100%; height: 100%; object-fit: contain; }
+a { color: var(--wine); text-underline-offset: 4px; }
+summary, label { cursor: pointer; }
+:focus-visible, .zoom:focus-visible + .size {
+  outline: 3px solid var(--wine);
+  outline-offset: 3px;
+}
+.wrap {
+  max-width: var(--measure);
+  margin-inline: auto;
+  padding-left: max(var(--gutter), env(safe-area-inset-left));
+  padding-right: max(var(--gutter), env(safe-area-inset-right));
+}
 
-.wrap { width: 100%; max-width: var(--measure); margin: 0 auto; padding-left: max(var(--gutter), env(safe-area-inset-left)); padding-right: max(var(--gutter), env(safe-area-inset-right)); }
-
-/* 1. 고지 바 — 첫 화면, 주 버튼보다 앞 */
-.notice { background: var(--surface-2); border-bottom: 1px solid var(--line); color: var(--ink-2); font-size: 12px; line-height: 1.5; padding: 12px 0; }
+.notice {
+  padding: 7px 0;
+  background: var(--mat);
+  color: var(--muted);
+  font-size: .8125rem;
+}
 .notice p { text-wrap: balance; }
-.notice b { font-weight: 400; color: var(--ink-1); }
-
-/* 2. 소개 */
-.who { padding-top: var(--section); }
-.who-row { display: flex; align-items: center; gap: 16px; }
-.avatar { width: 80px; height: 80px; border-radius: 999px; border: 1px solid var(--line-strong); flex: none; background: var(--surface-2); }
-.who h1 { font: 400 40px/1.1 var(--font-display); letter-spacing: -0.01em; }
-.who-tag { color: var(--ink-2); font-size: 14px; line-height: 1.4; margin-top: 4px; }
-.bio { margin-top: 16px; color: var(--ink-1); font-size: 15px; line-height: 1.6; }
-.bio p + p { margin-top: 2px; }
-
-/* 3. 릴스별 룩 카드 */
-.reels { margin-top: var(--section); }
-.reel { padding: var(--section) 0 0; border-top: 1px solid var(--line); }
-.reel:first-child { border-top: 0; padding-top: 0; }
-.reel + .reel { margin-top: var(--section); }
-.reel-date { font-size: 12px; color: var(--ink-3); line-height: 1.4; }
-.reel h2 { font: 400 28px/1.25 var(--font-display); margin-top: 4px; text-wrap: balance; }
-.reel-sub { color: var(--ink-2); font-size: 15px; margin-top: 2px; }
-.looks { margin-top: 16px; display: grid; gap: 12px; }
-.look { display: flex; gap: 16px; padding: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); }
-.look-img { width: 132px; height: 176px; flex: none; object-fit: cover; border-radius: var(--r-sm); background: var(--surface-2); border: 1px solid var(--line); }
-.look-body { display: flex; flex-direction: column; min-width: 0; flex: 1; }
-.look-no { font: 400 24px/1.2 var(--font-display); }
-.look-name { font-size: 16px; line-height: 1.4; margin-top: 4px; }
-.look-store { color: var(--ink-2); font-size: 14px; line-height: 1.4; margin-top: 2px; }
-
-/* 주 버튼 — 하나의 스타일 */
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 0 20px; margin-top: auto;
-  background: var(--accent); color: var(--on-accent); border-radius: 999px; text-decoration: none; font-size: 15px; line-height: 1.2; white-space: nowrap;
-  -webkit-tap-highlight-color: transparent; transition: transform 0.12s var(--ease); }
-.btn:active { transform: scale(0.98); }
-.btn .i { width: 16px; height: 16px; flex: none; }
-@media (hover: hover) and (pointer: fine) { .btn:hover { background: var(--accent-hover); } }
-
-.empty { margin-top: var(--section); padding: var(--section) 0; border-top: 1px solid var(--line); color: var(--ink-2); }
-.empty h2 { font: 400 28px/1.25 var(--font-display); color: var(--ink-1); }
-.empty p { margin-top: 8px; }
-
-/* 4. 맺음 */
-.foot { margin-top: var(--section); padding-top: 24px; padding-bottom: 48px; border-top: 1px solid var(--line); color: var(--ink-2); font-size: 14px; }
-.foot p + p { margin-top: 12px; }
-.back { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
-
-/* 모션 허용 목록(DESIGN.md Motion): ① 첫 화면 등장 ② 버튼 눌림. 그 밖 없음 */
-@keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
-@media (prefers-reduced-motion: no-preference) {
-  .rise { animation: rise 0.4s var(--ease) both; }
-  .rise.d1 { animation-delay: 80ms; }
-  .rise.d2 { animation-delay: 160ms; }
-  .rise.d3 { animation-delay: 240ms; }
+.who { display: flex; align-items: center; gap: 12px; padding-block: 14px; }
+.avatar { flex: none; width: 48px; height: 48px; border-radius: 50%; }
+.who p { color: var(--muted); font-size: .8125rem; }
+.jump, .back, .size, .action {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 44px;
+  min-height: 44px;
+  font-weight: 600;
+  font-size: .875rem;
+  color: var(--wine);
 }
-@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
-@media (max-width: 360px) { .look-img { width: 112px; height: 150px; } .look { gap: 12px; } }
+.jump { margin-left: auto; flex: none; max-width: 36%; text-decoration: none; }
+.jump::after, summary::after {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-2px) rotate(45deg);
+  margin-inline: 2px;
+}
+
+/* 날짜와 확대 도구는 한 줄. 제목과 사진은 양쪽 끝까지 쓴다. */
+.latest, .archive {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  border-top: 1px solid var(--wine);
+}
+.date, .issue time {
+  color: var(--wine);
+  font-size: .8125rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.latest h2, .sheets, .issues { grid-column: 1 / -1; }
+.latest h2 { margin-bottom: 12px; }
+.zoom { position: absolute; width: 1px; height: 1px; margin: 0; clip-path: inset(50%); }
+.size { font-size: .8125rem; color: var(--muted); }
+.size svg { width: 17px; height: 17px; }
+.reduce, .zoom:checked + .size .enlarge { display: none; }
+.zoom:checked + .size .reduce { display: inline; }
+.zoom:checked + .size { color: var(--wine); }
+
+/* 기본 사진첩. 제목·상점명이 길어져도 버튼은 각 행 아래에 맞춘다. */
+.looks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 12px;
+}
+.looks li:only-child { grid-column: 1 / -1; }
+.btn { display: flex; flex-direction: column; height: 100%; text-decoration: none; }
+.shot {
+  position: relative;
+  display: block;
+  aspect-ratio: 9 / 16;
+  width: 100%;
+  background: var(--mat);
+}
+.shot img { position: absolute; top: 0; left: 0; }
+.tab {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  max-width: 100%;
+  padding: 3px 8px 4px 5px;
+  background: var(--paper);
+  font-size: 1.375rem;
+}
+.btn svg {
+  flex: none;
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.tab svg { width: 12px; height: 12px; }
+.caption { display: flex; flex-direction: column; flex: 1; padding-top: 10px; }
+.number { display: none; flex: none; width: 3.25rem; white-space: nowrap; }
+.item { min-width: 0; color: var(--ink); font-size: .9375rem; font-weight: 600; line-height: 1.4; }
+.store { display: block; font-size: .8125rem; font-weight: 400; margin-top: 2px; color: var(--muted); }
+.action {
+  margin-top: auto;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--wine);
+}
+
+/* 휴대폰의 세 컷. 큰 사진 하나의 높이 = 작은 사진 둘 + 사이 8px.
+   가로 여백 8px + 세로 여백의 폭 환산 4.5px(8×9/16)을 먼저 뺀다.
+   ::before가 사진 자리를 잡고 각 링크의 설명은 그 아래 문서 흐름에 남는다. */
+@media (max-width: 719px) {
+  .zoom:not(:checked) ~ .sheets .trio {
+    --small: calc((100% - 12.5px) / 3);
+    --large: calc(100% - var(--small) - 8px);
+    position: relative;
+    display: block;
+  }
+  .zoom:not(:checked) ~ .sheets .trio::before {
+    content: "";
+    display: block;
+    width: var(--large);
+    aspect-ratio: 9 / 16;
+    margin-bottom: 6px;
+  }
+  .zoom:not(:checked) ~ .sheets .trio .shot {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: var(--small);
+  }
+  .zoom:not(:checked) ~ .sheets .trio li:first-child .shot {
+    left: 0;
+    right: auto;
+    width: var(--large);
+  }
+  .zoom:not(:checked) ~ .sheets .trio li:nth-child(3) .shot { transform: translateY(calc(100% + 8px)); }
+  .zoom:not(:checked) ~ .sheets .trio li + li .tab { font-size: 1.125rem; padding: 2px 5px 3px 3px; gap: 2px; }
+  .zoom:not(:checked) ~ .sheets .trio li + li .tab svg { width: 10px; height: 10px; }
+  .zoom:not(:checked) ~ .sheets .trio li + li { border-top: 1px solid var(--rule); }
+  .zoom:not(:checked) ~ .sheets .trio .number { display: block; font-size: 1.375rem; }
+  .zoom:checked ~ .sheets .looks { display: block; }
+  .zoom:checked ~ .sheets li + li { margin-top: 24px; }
+  .zoom:checked ~ .sheets .shot { aspect-ratio: auto; }
+  .zoom:checked ~ .sheets .shot img { position: static; height: auto; }
+  .zoom:checked ~ .sheets .caption,
+  .zoom:not(:checked) ~ .sheets .trio .caption {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    padding-block: 8px;
+  }
+  .zoom:checked ~ .sheets .action,
+  .zoom:not(:checked) ~ .sheets .trio .action {
+    margin: 0 0 0 auto;
+    flex: none;
+    max-width: 40%;
+    gap: 3px;
+    font-size: .8125rem;
+  }
+}
+
+/* aspect-ratio 를 모르는 옛 인앱 브라우저(iOS 14 이하 등)에서도 사진 자리가 0 이 되지 않게 여백으로 9:16 을 만든다 */
+@supports not (aspect-ratio: 1) {
+  .shot::before { content: ""; display: block; padding-top: 177.78%; }
+  @media (max-width: 719px) {
+    .zoom:not(:checked) ~ .sheets .trio::before { padding-top: calc(118.52% - 6.8px); }
+    .zoom:checked ~ .sheets .shot::before { display: none; }
+  }
+}
+
+.motto { grid-column: 1 / -1; width: 100%; margin: 16px 0 0; color: var(--wine); font: 400 1.375rem/1.1 var(--hand); }
+.archive { margin-top: 32px; padding-top: 12px; scroll-margin-top: 12px; }
+.issues { margin-top: 12px; }
+details { border-top: 1px solid var(--rule); }
+details[open] { padding-bottom: 24px; }
+details[open] summary { padding-bottom: 0; }
+summary {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 34% minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 0;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after { color: var(--wine); margin-right: 5px; }
+details[open] summary::after { transform: translateY(2px) rotate(225deg); }
+.strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2px; }
+.strip img { aspect-ratio: 9 / 16; height: auto; object-fit: cover; background: var(--mat); }
+.issue { font-weight: 600; line-height: 1.4; }
+.issue time { display: block; margin-bottom: 4px; }
+.latest:last-child { padding-bottom: 24px; }
+.empty, .foot { padding-block: 24px 36px; border-top: 1px solid var(--rule); }
+.empty p, .foot { color: var(--muted); font-size: .875rem; }
+.empty p, .foot p + p { margin-top: 8px; }
+
+@media (hover: hover) {
+  .btn:hover .item, summary:hover .issue, .size:hover { color: var(--wine); }
+  .btn:hover .action, .jump:hover { text-decoration: underline 2px; }
+}
+.btn:focus-visible .shot { outline: 3px solid var(--wine); outline-offset: 2px; }
+@media (prefers-reduced-motion: no-preference) {
+  .action svg { transition: transform .15s ease-out; }
+  .btn:active .action svg { transform: translate(2px, -2px); }
+}
+@media (max-width: 359px) {
+  :root { --gutter: 12px; }
+  .who { gap: 8px; }
+  .avatar { width: 40px; height: 40px; }
+  .item { font-size: .875rem; }
+}
+@media (min-width: 720px) {
+  :root { --measure: 984px; --gutter: 32px; }
+  .who { padding-block: 20px; }
+  .latest { display: flex; flex-wrap: wrap; align-items: baseline; gap: 18px; padding-top: 24px; }
+  .latest h2 { font-size: 2.5rem; margin: 0; }
+  .latest .sheets { width: 100%; }
+  details[open] summary { padding-bottom: 14px; }
+  .zoom, .size { display: none; }
+  .looks { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 18px; }
+  .looks li:only-child { max-width: 360px; }
+  .item { font-size: 1.0625rem; }
+  .archive { margin-top: 48px; padding-top: 24px; }
+  summary { grid-template-columns: 150px 1fr auto; gap: 24px; }
+  .issue { display: flex; gap: 24px; align-items: baseline; font-size: 1.125rem; }
+}
