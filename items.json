@@ -1,6 +1,64 @@
 {
- "updated": "2026-12-22T21:07:26+09:00",
+ "updated": "2026-12-25T13:47:10+09:00",
  "cards": [
+  {
+   "code": "jw12",
+   "date": "2026-12-24",
+   "theme": "연말 송년회 원피스룩",
+   "sub": "원피스는 포기 못 함",
+   "looks": [
+    {
+     "no": 1,
+     "name": "벨벳 원피스 + 볼레로 세트",
+     "store": "클로디",
+     "link": "https://s.zigzag.kr/abr/ttlfJHoP5p",
+     "photo": "covers/jw12_1.webp"
+    },
+    {
+     "no": 2,
+     "name": "하트넥 새틴 배색원피스",
+     "store": "프롬데이원",
+     "link": "https://s.zigzag.kr/abr/EqikWCIF5f",
+     "photo": "covers/jw12_2.webp"
+    },
+    {
+     "no": 3,
+     "name": "트위드 자켓 + 롱원피스 세트",
+     "store": "리리앤코",
+     "link": "https://s.zigzag.kr/abr/bGyBPwk51J",
+     "photo": "covers/jw12_3.webp"
+    }
+   ]
+  },
+  {
+   "code": "jw11",
+   "date": "2026-12-23",
+   "theme": "크리스마스 트리 데이트룩",
+   "sub": "트리 보러 가는 날",
+   "looks": [
+    {
+     "no": 1,
+     "name": "크림 트위드 셋업",
+     "store": "아뜨랑스",
+     "link": "https://s.zigzag.kr/abr/YyYTFHA1vY",
+     "photo": "covers/jw11_1.webp"
+    },
+    {
+     "no": 2,
+     "name": "뽀글이 퍼 더플 자켓",
+     "store": "스파오",
+     "link": "https://s.zigzag.kr/abr/fu1AFXS1J8",
+     "photo": "covers/jw11_2.webp"
+    },
+    {
+     "no": 3,
+     "name": "배색 트위드 셋업",
+     "store": "아뜨랑스",
+     "link": "https://s.zigzag.kr/abr/E12HM3Ukyi",
+     "photo": "covers/jw11_3.webp"
+    }
+   ]
+  },
   {
    "code": "jw09",
    "date": "2026-12-22",
