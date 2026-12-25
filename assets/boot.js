@@ -5,3 +5,8 @@ document.documentElement.classList.add("js");
 (window.goatcounter = window.goatcounter || {});
 if (location.protocol === "https:") window.goatcounter.path = "/";
 else { window.goatcounter.no_onload = true; window.goatcounter.no_events = true; }
+/* 옛 주소(1225 전 인스타 프로필·공유 링크)로 들어오면 새 주소로 — 옛 주소 방문은 세지 않는다(새 주소에서 한 번만 셈) */
+if (location.hostname === "jiwoo-afterwork.github.io") {
+  window.goatcounter.no_onload = true; window.goatcounter.no_events = true;
+  location.replace("https://jiwoo-afterwork.pages.dev/" + location.search + location.hash);
+}
