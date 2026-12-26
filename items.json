@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-25T13:47:10+09:00",
+ "updated": "2026-12-26T21:09:36+09:00",
  "cards": [
+  {
+   "code": "jw13",
+   "date": "2026-12-26",
+   "theme": "새해 첫 출근룩",
+   "sub": "작년처럼 입긴 싫음",
+   "looks": [
+    {
+     "no": 1,
+     "name": "벨티드 울 하프코트",
+     "store": "하네",
+     "link": "https://s.zigzag.kr/abr/hWGJ6UKoWP",
+     "photo": "covers/jw13_1.webp"
+    },
+    {
+     "no": 2,
+     "name": "더블자켓 + 슬랙스 세트",
+     "store": "조이유",
+     "link": "https://s.zigzag.kr/abr/LbnrH2z4xP",
+     "photo": "covers/jw13_2.webp"
+    },
+    {
+     "no": 3,
+     "name": "배색카라 벨티드 원피스",
+     "store": "코코앤유",
+     "link": "https://s.zigzag.kr/abr/SZLZP7JQFi",
+     "photo": "covers/jw13_3.webp"
+    }
+   ]
+  },
   {
    "code": "jw12",
    "date": "2026-12-24",
