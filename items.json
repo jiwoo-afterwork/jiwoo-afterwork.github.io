@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-26T21:09:36+09:00",
+ "updated": "2026-12-27T21:02:04+09:00",
  "cards": [
+  {
+   "code": "jw14",
+   "date": "2026-12-27",
+   "theme": "새해 연휴 기차여행룩",
+   "sub": "패딩 말고 뭐 입지?",
+   "looks": [
+    {
+     "no": 1,
+     "name": "벨티드 더블 롱코트",
+     "store": "케이클럽",
+     "link": "https://s.zigzag.kr/abr/ALXbv49vqL",
+     "photo": "covers/jw14_1.webp"
+    },
+    {
+     "no": 2,
+     "name": "스웨이드 퍼 무스탕",
+     "store": "마이온",
+     "link": "https://s.zigzag.kr/abr/PqbCjtGm9a",
+     "photo": "covers/jw14_2.webp"
+    },
+    {
+     "no": 3,
+     "name": "꽈배기 니트 셋업",
+     "store": "달리호텔",
+     "link": "https://s.zigzag.kr/abr/e7Zs3RCJNn",
+     "photo": "covers/jw14_3.webp"
+    }
+   ]
+  },
   {
    "code": "jw13",
    "date": "2026-12-26",
