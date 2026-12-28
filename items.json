@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-27T21:02:04+09:00",
+ "updated": "2026-12-28T21:01:53+09:00",
  "cards": [
+  {
+   "code": "jw15",
+   "date": "2026-12-28",
+   "theme": "주말 데일리룩",
+   "sub": "편하게 입는 세 벌",
+   "looks": [
+    {
+     "no": 1,
+     "name": "코듀로이 카라 자켓",
+     "store": "케이클럽",
+     "link": "https://s.zigzag.kr/abr/S7u1qIDw2H",
+     "photo": "covers/jw15_1.webp"
+    },
+    {
+     "no": 2,
+     "name": "오버핏 후드집업",
+     "store": "베이델리",
+     "link": "https://s.zigzag.kr/abr/LenN8xVr1d",
+     "photo": "covers/jw15_2.webp"
+    },
+    {
+     "no": 3,
+     "name": "퍼플리스 집업",
+     "store": "스파오",
+     "link": "https://s.zigzag.kr/abr/YVlpuyLHSL",
+     "photo": "covers/jw15_3.webp"
+    }
+   ]
+  },
   {
    "code": "jw14",
    "date": "2026-12-27",
