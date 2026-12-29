@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-28T21:01:53+09:00",
+ "updated": "2026-12-29T21:05:35+09:00",
  "cards": [
+  {
+   "code": "jw16",
+   "date": "2026-12-29",
+   "theme": "한파 데일리룩",
+   "sub": "한파 데일리룩 세 벌",
+   "looks": [
+    {
+     "no": 1,
+     "name": "퍼카라 숏패딩",
+     "store": "미쏘",
+     "link": "https://s.zigzag.kr/abr/KyRInDzsUQ",
+     "photo": "covers/jw16_1.webp"
+    },
+    {
+     "no": 2,
+     "name": "떡볶이 더플코트",
+     "store": "핫핑",
+     "link": "https://s.zigzag.kr/abr/F6mkFIBhiV",
+     "photo": "covers/jw16_2.webp"
+    },
+    {
+     "no": 3,
+     "name": "하이넥 퍼 코트",
+     "store": "메이빈스",
+     "link": "https://s.zigzag.kr/abr/WG4lWmNIQ6",
+     "photo": "covers/jw16_3.webp"
+    }
+   ]
+  },
   {
    "code": "jw15",
    "date": "2026-12-28",
