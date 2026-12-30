@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-29T21:05:35+09:00",
+ "updated": "2026-12-30T21:02:53+09:00",
  "cards": [
+  {
+   "code": "jw17",
+   "date": "2026-12-30",
+   "theme": "새해 서점 나들이룩",
+   "sub": "서점 갈 때 입는 옷",
+   "looks": [
+    {
+     "no": 1,
+     "name": "덤블 무스탕 자켓",
+     "store": "그레이스뮤즈",
+     "link": "https://s.zigzag.kr/abr/8GQaxkKjCA",
+     "photo": "covers/jw17_1.webp"
+    },
+    {
+     "no": 2,
+     "name": "울 부클 하프코트",
+     "store": "케이클럽",
+     "link": "https://s.zigzag.kr/abr/n6ZgYrbELj",
+     "photo": "covers/jw17_2.webp"
+    },
+    {
+     "no": 3,
+     "name": "후드 숏패딩",
+     "store": "디어먼트",
+     "link": "https://s.zigzag.kr/abr/RRY1fdfoMJ",
+     "photo": "covers/jw17_3.webp"
+    }
+   ]
+  },
   {
    "code": "jw16",
    "date": "2026-12-29",
