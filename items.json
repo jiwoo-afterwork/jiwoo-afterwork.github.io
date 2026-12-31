@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-30T21:02:53+09:00",
+ "updated": "2026-12-31T21:01:20+09:00",
  "cards": [
+  {
+   "code": "jw18",
+   "date": "2026-12-31",
+   "theme": "새해 연휴 전시회룩",
+   "sub": "사진 잘 나오는 세 벌",
+   "looks": [
+    {
+     "no": 1,
+     "name": "누빔안감 레더 자켓",
+     "store": "에드모어",
+     "link": "https://s.zigzag.kr/abr/yZzKoNsZ6W",
+     "photo": "covers/jw18_1.webp"
+    },
+    {
+     "no": 2,
+     "name": "하이넥 울 숏코트",
+     "store": "아뜨랑스",
+     "link": "https://s.zigzag.kr/abr/EZ3fpHfBLg",
+     "photo": "covers/jw18_2.webp"
+    },
+    {
+     "no": 3,
+     "name": "벨벳카라 부클 자켓",
+     "store": "제로스트릿",
+     "link": "https://s.zigzag.kr/abr/9F7X6oQOaP",
+     "photo": "covers/jw18_3.webp"
+    }
+   ]
+  },
   {
    "code": "jw17",
    "date": "2026-12-30",
