@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-31T21:01:20+09:00",
+ "updated": "2027-01-01T21:08:27+09:00",
  "cards": [
+  {
+   "code": "jw19",
+   "date": "2027-01-01",
+   "theme": "새해 고궁 나들이룩",
+   "sub": "뭐 입고 걸을까?",
+   "looks": [
+    {
+     "no": 1,
+     "name": "누빔안감 카키 야상",
+     "store": "매니크",
+     "link": "https://s.zigzag.kr/abr/qdWy9gfsiz",
+     "photo": "covers/jw19_1.webp"
+    },
+    {
+     "no": 2,
+     "name": "하이넥 크림 숏패딩",
+     "store": "디어먼트",
+     "link": "https://s.zigzag.kr/abr/eHgBnqbxjj",
+     "photo": "covers/jw19_2.webp"
+    },
+    {
+     "no": 3,
+     "name": "버건디 플리스 집업",
+     "store": "하네",
+     "link": "https://s.zigzag.kr/abr/SJfPv7I5X1",
+     "photo": "covers/jw19_3.webp"
+    }
+   ]
+  },
   {
    "code": "jw18",
    "date": "2026-12-31",
