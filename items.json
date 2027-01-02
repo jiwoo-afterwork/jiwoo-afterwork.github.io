@@ -1,6 +1,35 @@
 {
- "updated": "2027-01-01T21:08:27+09:00",
+ "updated": "2027-01-02T21:06:31+09:00",
  "cards": [
+  {
+   "code": "jw20",
+   "date": "2027-01-02",
+   "theme": "새해 첫 월요일 출근룩",
+   "sub": "뭐 입을지 정했어요?",
+   "looks": [
+    {
+     "no": 1,
+     "name": "브라운 코듀로이 자켓",
+     "store": "메이빈스",
+     "link": "https://s.zigzag.kr/abr/TLfBlemUDu",
+     "photo": "covers/jw20_1.webp"
+    },
+    {
+     "no": 2,
+     "name": "오버핏 울 자켓",
+     "store": "메이빈스",
+     "link": "https://s.zigzag.kr/abr/UYI08dhNw6",
+     "photo": "covers/jw20_2.webp"
+    },
+    {
+     "no": 3,
+     "name": "버튼 카라 니트",
+     "store": "매니크",
+     "link": "https://s.zigzag.kr/abr/D2eePtG3Jh",
+     "photo": "covers/jw20_3.webp"
+    }
+   ]
+  },
   {
    "code": "jw19",
    "date": "2027-01-01",
